@@ -12,7 +12,7 @@ RUN npm install
 COPY . .
 
 # Baked in at build time: where the browser finds the backend
-ENV REACT_APP_BACKEND_URL=http://localhost:8080
+ENV REACT_APP_BACKEND_URL=http://localhost:8000/api
 
 RUN npm run build
 
